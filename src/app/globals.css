@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground: #243342;
+  --background: #F5F5F5;
+  --gray-100: #F5F5F5;
+  --gray-200: #E6E9EC;
+  --gray-300: #CDD3D8;
+  --gray-400: #B4BDC5;
+  --gray-500: #687A8B;
+  --gray-600: #364E65;
+  --gray-700: #243342;
+  --success: #2FC584;
+}
+
+@layer base {
+  body {
+    @apply text-gray-700 bg-gray-100;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1 {
+    @apply text-lg font-medium leading-[1.21];
+  }
+
+  h2 {
+    @apply text-sm font-semibold leading-[1.43] text-gray-500;
+  }
+
+  button {
+    @apply text-sm font-medium leading-[1.57];
+  }
+
+  input {
+    @apply text-[15px] leading-[1.53];
+  }
+}
+
+@layer components {
+  .icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+.fa-regular.fa-magnifying-glass::before {
+  content: "\f002";
+}
+
+.fa-regular.fa-circle-check::before {
+  content: "\f058";
+}
+
+.fa-regular.fa-circle-xmark::before {
+  content: "\f057";
+}
+
+.fa-solid.fa-circle-check::before {
+  content: "\f058";
+}
+
+.fa-solid.fa-circle-xmark::before {
+  content: "\f057";
+}
+
+.fa-solid.fa-chevron-right::before {
+  content: "\f054";
+}
+
+.fa-solid.fa-chevron-down::before {
+  content: "\f078";
+}
+
+/* Fix icon alignment */
+i.fa-regular,
+i.fa-solid {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 1em;
+  width: 1em;
+  line-height: 1;
+  vertical-align: middle;
+}
+
+/* Fix font-weight */
+.font-medium {
+  font-weight: 500 !important;
+}
+
+.font-semibold {
+  font-weight: 600 !important;
+}
+
+/* Fix base styles */
+body {
+  color: var(--foreground);
+  background: var(--background);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1 {
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.21;
+}
+
+h2 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.43;
+  color: var(--gray-500);
+}
+
+button {
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.57;
+}
